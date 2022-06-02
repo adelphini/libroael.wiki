@@ -1,0 +1,1 @@
+Arquivos modelos com suas respectivas explicações do Asterisk® SCF™.
